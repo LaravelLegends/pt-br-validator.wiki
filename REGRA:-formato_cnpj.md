@@ -16,9 +16,11 @@ Para que essa regra retorne `true`,  é necessário que o CNPJ contenha a másca
 
 **Observação**: Não confundir essa regra com `cnpj`, pois `formato_cnpj` validará apenas o formato. Se houver necessidade de validar o CNPJ juntamente com sua máscara, utilize a regra `cnpj` em conjunto.
 
+Exemplo: 
+
 ```php
 
-$this->Validate($request, [
+$this->validate($request, [
    'cnpj' => 'required|formato_cnpj|cnpj'
 ]);
 
