@@ -1,3 +1,5 @@
+# Regra: `formato_cnpj`
+
 O validador `formato_cnpj` tem como finalidade validar se determinado CNPJ possui a máscara correta.
 
 Exemplo
