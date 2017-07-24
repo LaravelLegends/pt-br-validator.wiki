@@ -14,7 +14,7 @@ $this->validate($request, [
 
 Para que essa regra retorne `true`,  é necessário que o CNPJ contenha a máscara `00.000.000/0000-00`.
 
-**Observação**: Não confundir essa regra com `cnpj`, pois `formato_cnpj` validará apenas o formato. Se houver necessidade de validar o CNPJ juntamente com sua máscara, utilize a regra `cnpj` em conjunto.
+**Observação**: Não confundir a regra `formato_cnpj` com `cnpj`, pois `formato_cnpj` validará apenas o formato. Se houver necessidade de validar o CNPJ juntamente com sua máscara, utilize a regra `cnpj` em conjunto.
 
 Exemplo: 
 
